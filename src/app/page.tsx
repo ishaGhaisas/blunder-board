@@ -69,7 +69,7 @@ export default function HomePage() {
 
         <div className="mt-8 text-center text-sm text-gray-500">
           <p>Enter any public Lichess username to see their game statistics</p>
-          <p className="mt-2">Try: Hikaru, DrNykterstein, or your own username</p>
+          <p className="mt-2">Try: ishaGhaisas, DrNykterstein, or your own username</p>
         </div>
       </div>
     </main>
